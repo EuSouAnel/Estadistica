@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Estadística Bolivia 2024</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <nav>
+        <h2>📊 Estadística Bolivia 2024</h2>
+        <div class="menu">
+            <button onclick="mostrar('inicio')">Inicio</button>
+            <button onclick="mostrar('objetivo')">Objetivo</button>
+            <button onclick="mostrar('datos')">Datos</button>
+            <button onclick="mostrar('frecuencias')">Frecuencias</button>
+            <button onclick="mostrar('estadisticas')">Estadísticas</button>
+            <button onclick="mostrar('probabilidad')">Probabilidad</button>
+            <button onclick="mostrar('graficos')">Gráficos</button>
+            <button onclick="mostrar('conclusiones')">Conclusiones</button>
+        </div>
+
+    </nav>
+
+<section id="inicio" class="activo">
+
+    <div class="portada">
+
+        <h3>📊 PROYECTO DE ESTADÍSTICA</h3>
+
+        <h1>
+            ACCESO A INTERNET EN LOS HOGARES
+            BOLIVIANOS (2024)
+        </h1>
+
+        <div class="linea"></div>
+
+        <p class="descripcion">
+            Análisis Estadístico utilizando datos oficiales
+            del Instituto Nacional de Estadística (INE).
+        </p>
+
+        <div class="linea"></div>
+
+        <h2 class="subtitulo">
+            INTEGRANTES
+        </h2>
+
+        <ul class="lista-integrantes">
+            <li>Anel Escarlet Ilimori Totola</li>
+            <li>Integrante 2</li>
+            <li>Integrante 3</li>
+            <li>Integrante 4</li>
+            <li>Integrante 5</li>
+            <li>Integrante 6</li>
+        </ul>
+
+        <div class="linea"></div>
+        <div class="datos-portada">
+            <p><strong>Carrera:</strong> Informática</p>
+             <p><strong>Materia:</strong> Estadística (INF-124) </p>
+            <p><strong>Fuente:</strong> INE Bolivia</p>
+            <p><strong>Gestión:</strong> 2026 </p>
+
+        </div>
+
+    </div>
+
+</section>
+<section id="objetivo">
+
+    <div class="objetivo-container">
+        <h1>🎯 Objetivo del Proyecto</h1>
+        <div class="linea"></div>
+        <h2>Objetivo General</h2>
+
+        <p class="objetivo-general">
+            Analizar el acceso a Internet en los hogares
+            bolivianos durante la gestión 2024 utilizando
+            herramientas de estadística descriptiva y
+            conceptos básicos de probabilidad.
+        </p>
+        <h2>Objetivos Específicos</h2>
+        <ul class="objetivos-lista">
+            <li>Organizar los datos obtenidos del INE.</li>
+            <li>Construir tablas de frecuencia.</li>
+            <li>Calcular medidas de tendencia central.</li>
+            <li>Calcular medidas de dispersión.</li>
+            <li>Analizar la distribución de los datos.</li>
+            <li>Aplicar conceptos básicos de probabilidad.</li>
+            <li>Representar los resultados mediante gráficos estadísticos.</li>
+        </ul>
+    </div>
+</section>
+
+    <!-- DATOS -->
+
+ <section id="datos">
+
+    <h1>📋 Datos del Estudio</h1>
+
+    <div class="linea"></div>
+
+    <h2>Descripción de los Datos</h2>
+
+    <p>
+        Los datos utilizados en este proyecto fueron
+        obtenidos del Instituto Nacional de Estadística
+        (INE) y corresponden al porcentaje de hogares
+        con acceso a Internet en los nueve departamentos
+        de Bolivia durante la gestión 2024.
+    </p>
+
+    <h2>Información General</h2>
+
+    <ul>
+        <li>
+            <strong>Fuente:</strong>
+            Instituto Nacional de Estadística (INE)
+        </li>
+        <li>
+            <strong>Variable:</strong>
+            Acceso a Internet (%)
+        </li>
+        <li>
+            <strong>Unidad de análisis:</strong>
+            Departamentos de Bolivia
+        </li>
+        <li>
+            <strong>Número de observaciones:</strong>
+            9 departamentos
+        </li>
+        <li>
+            <strong>Gestión:</strong>
+            2024
+        </li> 
+    </ul>
+    <div class="linea"></div>
+        <h2>Datos Originales</h2>
+
+    <table>
+        <tr>
+            <th>Departamento</th>
+            <th>Internet (%)</th>
+        </tr>
+        <tr>
+            <td>Chuquisaca</td>
+            <td>64.31</td>
+        </tr>
+        <tr>
+            <td>La Paz</td>
+            <td>68.85</td>
+        </tr>
+        <tr>
+            <td>Cochabamba</td>
+            <td>77.19</td>
+        </tr>
+        <tr>
+            <td>Oruro</td>
+            <td>76.13</td>
+        </tr>
+        <tr>
+            <td>Potosí</td>
+            <td>58.59</td>
+        </tr>
+        <tr>
+            <td>Tarija</td>
+            <td>78.38</td>
+        </tr>
+        <tr>
+            <td>Santa Cruz</td>
+            <td>87.02</td>
+        </tr>
+        <tr>
+            <td>Beni</td>
+            <td>69.02</td>
+        </tr>
+        <tr>
+            <td>Pando</td>
+            <td>83.42</td>
+        </tr>
+        </table>
+            <div class="linea"></div>
+                <h2>Caracterización Estadística</h2>
+        <p>
+            <strong>Variable:</strong>
+            Porcentaje de hogares con acceso a Internet.
+        </p>
+    <p>
+    <strong>Tipo de variable:</strong>
+    Cuantitativa continua.
+    </p>
+    <p>
+    <strong>Población:</strong>
+    Todos los departamentos de Bolivia.
+    </p>
+    <p>
+    <strong>Muestra:</strong>
+    Los nueve departamentos registrados por el INE.
+    </p>
+
+
+</section>
+
+    
+
+
+    <!-- FRECUENCIAS -->
+
+<section id="frecuencias">
+    <h1>📈 Tabla de Frecuencias</h1>
+
+    <div class="linea"></div>
+
+    <p>
+        Se construyó una tabla de frecuencias agrupada
+        para analizar la distribución de los porcentajes
+        de acceso a Internet en los hogares bolivianos.
+    </p>
+
+    <h2>Tabla de Frecuencias</h2>
+
+    <table>
+        <tr>
+            <th>Intervalo (%)</th>
+            <th>Xi</th>
+            <th>fi</th>
+            <th>hi</th>
+            <th>Fi</th>
+            <th>Hi</th>
+            <th>%</th>
+        </tr>
+        <tr>
+            <td>55 - 64.99</td>
+            <td>60</td>
+            <td>2</td>
+            <td>0.2222</td>
+            <td>2</td>
+            <td>0.2222</td>
+            <td>22%</td>
+        </tr>
+        <tr>
+            <td>65 - 74.99</td>
+            <td>70</td>
+            <td>2</td>
+            <td>0.2222</td>
+            <td>4</td>
+            <td>0.4444</td>
+            <td>22%</td>
+        </tr>
+        <tr>
+            <td>75 - 84.99</td>
+            <td>80</td>
+            <td>4</td>
+            <td>0.4444</td>
+            <td>8</td>
+            <td>0.8889</td>
+            <td>44%</td>
+        </tr>
+        <tr>
+            <td>85 - 94.99</td>
+            <td>90</td>
+            <td>1</td>
+            <td>0.1111</td>
+            <td>9</td>
+            <td>1</td>
+            <td>11%</td>
+        </tr>
+        <tr>
+            <td>TOTAL</td>
+            <td></td>
+            <td>9</td>
+            <td>1</td>
+            <td></td>
+            <td></td>
+            <td>100%</td>
+        </tr>
+    </table>
+    <div class="linea"></div>
+
+    <h2>Histograma</h2>
+    <canvas id="histograma"></canvas>
+        <div class="interpretacion">
+            <h3>Interpretación</h3>
+                <p>
+                    El histograma muestra que la mayor concentración
+                    de departamentos se encuentra en el intervalo
+                    comprendido entre 75 % y 84.99 % de acceso a
+                    Internet, con una frecuencia de 4 departamentos.
+                    Esto representa aproximadamente el 44 % de las
+                    observaciones analizadas.
+                </p>
+        </div>
+    <div class="linea"></div>
+
+    <h2>Polígono de Frecuencias</h2>
+    <canvas id="poligono"></canvas>
+            <div class="interpretacion">
+            <h3>Interpretación</h3>
+                <p>
+                    El polígono de frecuencias evidencia una
+                    concentración de los datos alrededor de la marca
+                    de clase 80, correspondiente al intervalo
+                    75 % - 84.99 %. La distribución presenta una
+                    tendencia hacia valores altos de acceso a
+                    Internet en los hogares bolivianos.
+                </p>
+        </div>
+    <div class="linea"></div>
+    <h2>Ojiva</h2>
+    <canvas id="ojiva"></canvas>
+            <div class="interpretacion">
+            <h3>Interpretación</h3>
+                <p>
+                    La ojiva muestra el comportamiento acumulado
+                    de las frecuencias. Se observa que 8 de los
+                    9 departamentos analizados presentan niveles
+                    de acceso a Internet inferiores al 85 %.
+                    Esto equivale aproximadamente al 89 % de las
+                    observaciones.
+                </p>
+        </div>
+    <div class="linea"></div>
+        <h2>📚 Fórmulas Utilizadas</h2>
+    <div class="formula">
+        <h3>Frecuencia Relativa (hi)</h3>
+        <p>hi = fi / n</p>
+        <p>
+            Representa la proporción de datos que
+            pertenecen a cada intervalo.
+        </p>
+    </div>
+
+    <div class="formula">
+        <h3>Frecuencia Acumulada (Fi)</h3>
+        <p>Fi = Σfi</p>
+        <p>
+            Acumula progresivamente las frecuencias
+            absolutas.
+        </p>
+    </div>
+    <div class="formula">
+        <h3>Frecuencia Relativa Acumulada (Hi)</h3>
+        <p>Hi = Σhi</p>
+        <p>
+            Muestra la proporción acumulada de datos.
+        </p>
+    </div>
+    <div class="formula">
+        <h3>Marca de Clase (Xi)</h3>
+        <p>Xi = (LI + LS) / 2</p>
+        <p>
+            Corresponde al punto medio de cada intervalo.
+        </p>
+    </div>
+    <h2>📌 Conclusiones de la Distribución</h2>
+
+    <div class="interpretacion">
+        <p>
+            Los gráficos estadísticos permiten observar
+            que la mayoría de los departamentos bolivianos
+            presentan porcentajes relativamente altos de
+            acceso a Internet. La mayor concentración se
+            encuentra entre 75 % y 84.99 %, mientras que
+            únicamente un departamento supera el 85 %.
+            En general, la distribución refleja una
+            tendencia favorable hacia la conectividad
+            digital en el país.
+
+        </p>
+
+    </div>
+
+</section>
+
+    <!-- ESTADÍSTICAS -->
+
+    <section id="estadisticas">
+
+        <h1>📐 Medidas de Tendencia Central y Dispersión</h1>
+
+        <div class="linea"></div>
+
+        <p>
+            Estas medidas permiten resumir y describir el
+            comportamiento de los porcentajes de acceso a
+            Internet en los departamentos de Bolivia.
+        </p>
+
+        <h2>Resumen de Resultados</h2>
+
+        <table>
+            <tr>
+                <th>Medida</th>
+                <th>Valor</th>
+            </tr>
+
+            <tr>
+                <td>Media</td>
+                <td>73,66 %</td>
+            </tr>
+
+            <tr>
+                <td>Mediana</td>
+                <td>76,13 %</td>
+            </tr>
+
+            <tr>
+                <td>Moda</td>
+                <td>Amodal</td>
+            </tr>
+
+            <tr>
+                <td>Rango</td>
+                <td>28,43</td>
+            </tr>
+
+            <tr>
+                <td>Varianza</td>
+                <td>84,22</td>
+            </tr>
+
+            <tr>
+                <td>Desviación Estándar</td>
+                <td>9,18</td>
+            </tr>
+
+            <tr>
+                <td>Coeficiente de Variación</td>
+                <td>12,46 %</td>
+            </tr>
+
+        </table>
+        <div class="linea"></div>
+
+<h2>📍 Medidas de Tendencia Central</h2>
+
+<canvas id="graficoCentralizacion"></canvas>
+
+<div class="interpretacion">
+    <h3>Interpretación</h3>
+
+    <p>
+        Se observa que la media (73,66 %) y la mediana
+        (76,13 %) se encuentran muy próximas entre sí.
+        Esto sugiere que los porcentajes de acceso a
+        Internet presentan una distribución relativamente
+        equilibrada y sin valores extremos que afecten
+        significativamente al promedio.
+    </p>
+</div>
+
+<div class="linea"></div>
+
+<h2>📏 Medidas de Dispersión</h2>
+
+<canvas id="graficoDispersion"></canvas>
+
+<div class="interpretacion">
+    <h3>Interpretación</h3>
+
+    <p>
+            La línea central representa la media de acceso
+            a Internet (73.66 %).
+
+            Las líneas discontinuas indican una desviación
+            estándar por debajo y por encima de la media.
+
+            Se observa que la mayoría de los departamentos
+            se encuentra dentro de este intervalo, lo que
+            confirma una dispersión moderada y una relativa
+            homogeneidad en los niveles de acceso a Internet.
+    </p>
+</div>
+
+        <div class="linea"></div>
+
+        <div class="estadistica">
+
+            <h3>📊 Media Aritmética</h3>
+
+            <p><strong>Fórmula:</strong></p>
+
+            <p class="formula-texto">
+                x̄ = Σx / n
+            </p>
+
+            <p><strong>Resultado:</strong> 73,66 %</p>
+
+            <p>
+                Se observa que, en promedio, los departamentos de Bolivia presentan un 73,66 % 
+                de acceso a Internet. Este valor indica un nivel relativamente alto de 
+                conectividad en los hogares bolivianos.
+            </p>
+
+        </div>
+
+        <div class="estadistica">
+
+            <h3>📊 Mediana</h3>
+
+            <p><strong>Fórmula:</strong></p>
+
+            <p class="formula-texto">
+                Me = Valor Central
+            </p>
+
+            <p><strong>Resultado:</strong> 76,13 %</p>
+
+            <p>
+                Se observa que el 50 % de los departamentos tiene un acceso 
+                a Internet menor o igual al 76,13 %, mientras que el otro 50 % presenta 
+                porcentajes superiores. Esto muestra que la mayoría de los departamentos 
+                se encuentran alrededor de este valor
+            </p>
+
+        </div>
+
+        <div class="estadistica">
+
+            <h3>📊 Moda</h3>
+
+            <p><strong>Resultado:</strong> Amodal</p>
+
+            <p>
+                No existe moda debido a que todos los porcentajes son diferentes. 
+                Esto indica que ningún nivel de acceso a Internet predomina 
+                claramente sobre los demás.
+            </p>
+
+        </div>
+
+        <div class="estadistica">
+
+            <h3>📊 Rango</h3>
+
+            <p><strong>Fórmula:</strong></p>
+
+            <p class="formula-texto">
+                R = Máximo − Mínimo
+            </p>
+
+            <p><strong>Resultado:</strong> 28,43</p>
+
+            <p>
+                La varianza muestra que existe dispersión en los datos; sin embargo, 
+                esta no es excesivamente elevada, por lo que los porcentajes de acceso 
+                a Internet mantienen cierta uniformidad.
+            </p>
+
+        </div>
+
+        <div class="estadistica">
+
+            <h3>📊 Varianza</h3>
+
+            <p><strong>Fórmula:</strong></p>
+
+            <p class="formula-texto">
+                s² = Σ(x − x̄)² / (n − 1)
+            </p>
+
+            <p><strong>Resultado:</strong> 84,22</p>
+
+            <p>
+                La varianza muestra que existe dispersión en los datos; sin embargo, 
+                esta no es excesivamente elevada, por lo que los porcentajes de acceso 
+                a Internet mantienen cierta uniformidad.
+            </p>
+
+        </div>
+
+        <div class="estadistica">
+
+            <h3>📊 Desviación Estándar</h3>
+
+            <p><strong>Fórmula:</strong></p>
+
+            <p class="formula-texto">
+                s = √s²
+            </p>
+
+            <p><strong>Resultado:</strong> 9,18</p>
+
+            <p>
+                Los porcentajes de acceso a Internet se alejan en promedio 9,18 puntos 
+                porcentuales de la media. Esto indica una dispersión moderada entre los 
+                departamentos.
+            </p>
+
+        </div>
+
+        <div class="estadistica">
+
+            <h3>📊 Coeficiente de Variación</h3>
+
+            <p><strong>Fórmula:</strong></p>
+
+            <p class="formula-texto">
+                CV = (s / x̄) × 100
+            </p>
+
+            <p><strong>Resultado:</strong> 12,46 %</p>
+
+            <p>
+                Al ser menor al 15 %, el coeficiente de variación indica que los datos 
+                son relativamente homogéneos. Por tanto, los departamentos presentan comportamientos 
+                similares respecto al acceso a Internet.
+            </p>
+
+        </div>
+
+        <div class="interpretacion">
+
+            <h3>📌 Conclusión General</h3>
+
+            <p>
+
+                La media de acceso a Internet es de
+                73,66 %, lo que evidencia niveles altos
+                de conectividad en los hogares bolivianos.
+
+                La baja variabilidad observada mediante
+                el coeficiente de variación muestra que
+                los departamentos presentan comportamientos
+                relativamente similares.
+            </p>
+        </div>
+    <div class="linea"></div>
+            <h1>📦 Cuartiles y Percentiles</h1>
+
+    <div class="linea"></div>
+
+    <p>
+        Los cuartiles permiten dividir los datos en
+        cuatro partes iguales, facilitando el análisis
+        de la distribución del acceso a Internet en los
+        departamentos de Bolivia.
+    </p>
+
+    <h2>Tabla de Resultados</h2>
+
+    <table>
+
+        <tr>
+            <th>Medida</th>
+            <th>Valor (%)</th>
+        </tr>
+
+        <tr>
+            <td>Q1</td>
+            <td>68.85</td>
+        </tr>
+
+        <tr>
+            <td>Q2 (Mediana)</td>
+            <td>76.13</td>
+        </tr>
+
+        <tr>
+            <td>Q3</td>
+            <td>78.38</td>
+        </tr>
+
+        <tr>
+            <td>P25</td>
+            <td>68.85</td>
+        </tr>
+
+        <tr>
+            <td>P50</td>
+            <td>76.13</td>
+        </tr>
+
+        <tr>
+            <td>P75</td>
+            <td>78.38</td>
+        </tr>
+        <tr>
+            <td>P90</td>
+            <td>85.58</td>
+        </tr>
+
+    </table>
+
+    <div class="linea"></div>
+
+    <h2>📊 Cuartiles y Percentiles</h2>
+
+    <canvas id="boxplot"></canvas>
+
+    <div class="interpretacion">
+
+    <h3>Interpretación</h3>
+
+        <p>
+        El gráfico muestra la posición de los principales
+        estadísticos de localización dentro de la distribución.
+
+        El primer cuartil (Q1 o P25) indica que el 25 % de
+        los departamentos presenta niveles de acceso a
+        Internet menores o iguales al 68.85 %.
+
+        La mediana (Q2 o P50) divide la distribución en dos
+        grupos iguales, ubicándose en 76.13 %.
+
+        El tercer cuartil (Q3 o P75) muestra que el 75 % de
+        los departamentos tiene valores inferiores o iguales
+        a 78.38 %.
+
+        Finalmente, el percentil 90 indica que solamente un
+        10 % de los departamentos supera aproximadamente
+        el 85.58 % de acceso a Internet.
+        </p>
+
+    </div>
+
+    <div class="linea"></div>
+
+<h2>📚 Fórmulas Utilizadas</h2>
+
+<div class="estadistica">
+
+    <h3>📊 Rango</h3>
+
+    <p class="formula-texto">
+        R = Máximo − Mínimo
+    </p>
+
+    <p>
+        Mide la amplitud total de los datos.
+    </p>
+
+    <p>
+        Permitió conocer la diferencia existente entre
+        el departamento con mayor acceso y el de menor
+        acceso a Internet.
+    </p>
+
+</div>
+
+<div class="estadistica">
+
+    <h3>📊 Cuartiles</h3>
+
+    <p class="formula-texto">
+        Q1, Q2, Q3
+    </p>
+
+    <p>
+        Dividen la distribución en cuatro partes
+        iguales.
+    </p>
+
+    <p>
+        Nos permitieron identificar dónde se
+        concentra el 25 %, 50 % y 75 % de los
+        departamentos analizados.
+    </p>
+
+</div>
+
+<div class="estadistica">
+
+    <h3>📊 Percentiles</h3>
+
+    <p class="formula-texto">
+        Pk = k(n+1)/100
+    </p>
+
+    <p>
+        Dividen la distribución en cien partes
+        iguales.
+    </p>
+
+    <p>
+        Permitieron analizar posiciones específicas
+        dentro de la distribución, como el percentil
+        90, que identifica a los departamentos con
+        mayores niveles de acceso a Internet.
+    </p>
+
+</div>
+    <div class="linea"></div>
+
+    <div class="interpretacion">
+
+        <h3>📌 Conclusión</h3>
+
+        <p>
+            La mayor concentración de departamentos se
+            encuentra entre Q1 y Q3, lo que representa
+            el 50 % central de la distribución.
+
+            Esto confirma que los porcentajes de acceso
+            a Internet presentan una variabilidad
+            moderada y una distribución relativamente
+            estable.
+
+        </p>
+
+    </div>
+    <div class="linea"></div>
+
+    </section>
+
+    <!-- PROBABILIDAD -->
+
+    <section id="probabilidad">
+        <h2>Probabilidad y Bernoulli</h2>
+        <p>P = 0.7546</p>
+        <p>Q = 0.2454</p>
+
+    </section>
+
+    <!-- GRAFICOS -->
+
+    <section id="graficos">
+        <h2>Gráficos Estadísticos</h2>
+        <p>
+            Aquí irán los gráficos.
+        </p>
+    </section>
+
+    <!-- CONCLUSIONES -->
+
+    <section id="conclusiones">
+        <h2>Conclusiones</h2>
+        <ul>
+            <li>Santa Cruz presenta el mayor acceso a Internet.</li>
+            <li>Potosí presenta el menor acceso.</li>
+            <li>El promedio nacional supera el 70%.</li>
+        </ul>
+    </section>
+
+    <footer>
+        <h3>Proyecto de Estadística</h3>
+        <p>Carrera de Informática</p>
+        <p>Fuente: Instituto Nacional de Estadística (INE)</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
